@@ -2,7 +2,8 @@
 def read_numbers():
     num1 = float(input('Enter first number: '))
     num2 = float(input('Enter second number: '))
-    return num1, num2
+    num3 = float(input('Enter third number: ')) 
+    return num1, num2, num3
 
 # Simple menu.
 print('Welcome to the calculator!')
@@ -20,23 +21,23 @@ while True:
 
     if choice in ('1', '2', '3', '4', '5'):
         if choice == '1':
-            num1, num2 = read_numbers()
-            result = num1 + num2
+            num1, num2, num3 = read_numbers()
+            result = num1 + num2 + num3
             print(f'Result: {result}')
         
         elif choice == '2':
-            num1, num2 = read_numbers()
-            result = num1 - num2
+            num1, num2, num3 = read_numbers()
+            result = num1 - num2 - num3
             print(f'Result: {result}')
         
         elif choice == '3':
-            num1, num2 = read_numbers()
-            result = num1 * num2
+            num1, num2, num3 = read_numbers()
+            result = num1 * num2 * num3
             print(f'Result: {result}')
         
         elif choice == '4':
             try:
-                num1, num2 = read_numbers()
+                num1, num2, _ = read_numbers()
                 result = num1 / num2
                 print(f'Result: {result}')
             except ZeroDivisionError:
